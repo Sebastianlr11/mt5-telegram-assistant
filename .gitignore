@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# MetaTrader compiled output
+*.ex5
+*.log
+
+# Editor
+*.bak
+*.tmp
